@@ -1,7 +1,7 @@
 {
   "dealership": "Heartland Toyota",
-  "generated_at": "2026-12-10T12:01:17",
-  "vehicle_count": 46,
+  "generated_at": "2026-12-10T12:15:54",
+  "vehicle_count": 55,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -174,6 +174,13 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026ToyotaCamry",
+      "url": "https://willyml1979-dotcom.github.io/heartland-toyota-mirror/new/60010465961b.html",
+      "condition": "new",
+      "price": 43923.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026ToyotaCorolla Cross",
       "url": "https://willyml1979-dotcom.github.io/heartland-toyota-mirror/new/00d63222f64a.html",
       "condition": "new",
@@ -209,10 +216,31 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026ToyotaCrown Signia",
+      "url": "https://willyml1979-dotcom.github.io/heartland-toyota-mirror/new/998dc1bdca0a.html",
+      "condition": "new",
+      "price": 65223.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026ToyotaGR Corolla",
       "url": "https://willyml1979-dotcom.github.io/heartland-toyota-mirror/new/35e66b09da6d.html",
       "condition": "new",
       "price": 62727.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026ToyotaGrand Highlander",
+      "url": "https://willyml1979-dotcom.github.io/heartland-toyota-mirror/new/49daadd5a460.html",
+      "condition": "new",
+      "price": 56133.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026ToyotaHighlander Hybrid",
+      "url": "https://willyml1979-dotcom.github.io/heartland-toyota-mirror/new/bf188c175b72.html",
+      "condition": "new",
+      "price": 67350.0,
       "price_currency": "CAD"
     },
     {
@@ -238,6 +266,13 @@
     },
     {
       "name": "2026ToyotaTacoma Double Cab AT",
+      "url": "https://willyml1979-dotcom.github.io/heartland-toyota-mirror/new/24dbfa3f3429.html",
+      "condition": "new",
+      "price": 53517.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026ToyotaTacoma Double Cab AT",
       "url": "https://willyml1979-dotcom.github.io/heartland-toyota-mirror/new/8344b52417fd.html",
       "condition": "new",
       "price": 53517.0,
@@ -259,6 +294,13 @@
     },
     {
       "name": "2026ToyotaTACOMA HV DOUBLE CAB",
+      "url": "https://willyml1979-dotcom.github.io/heartland-toyota-mirror/new/faf48fbfbb1a.html",
+      "condition": "new",
+      "price": 70287.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026ToyotaTACOMA HV DOUBLE CAB",
       "url": "https://willyml1979-dotcom.github.io/heartland-toyota-mirror/new/32f402f418b2.html",
       "condition": "new",
       "price": 68733.0,
@@ -276,6 +318,13 @@
       "url": "https://willyml1979-dotcom.github.io/heartland-toyota-mirror/new/922f69740c38.html",
       "condition": "new",
       "price": 80744.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026ToyotaTundra Hybrid",
+      "url": "https://willyml1979-dotcom.github.io/heartland-toyota-mirror/new/73313783ed5d.html",
+      "condition": "new",
+      "price": 85253.0,
       "price_currency": "CAD"
     },
     {
@@ -314,6 +363,13 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027ToyotaCamry",
+      "url": "https://willyml1979-dotcom.github.io/heartland-toyota-mirror/new/113f2af9f82e.html",
+      "condition": "new",
+      "price": 45535.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027ToyotaLand CruiserPending Deal",
       "url": "https://willyml1979-dotcom.github.io/heartland-toyota-mirror/new/cbe0e3539b65.html",
       "condition": "new",
@@ -323,6 +379,13 @@
     {
       "name": "2027ToyotaLand Cruiser",
       "url": "https://willyml1979-dotcom.github.io/heartland-toyota-mirror/new/2a77718627db.html",
+      "condition": "new",
+      "price": 85045.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027ToyotaLand Cruiser",
+      "url": "https://willyml1979-dotcom.github.io/heartland-toyota-mirror/new/f84dc9bfaf87.html",
       "condition": "new",
       "price": 85045.0,
       "price_currency": "CAD"
