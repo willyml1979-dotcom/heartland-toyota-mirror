@@ -1,15 +1,15 @@
 {
   "dealership": "Heartland Toyota",
-  "generated_at": "2026-11-18T19:22:19",
-  "vehicle_count": 38,
+  "generated_at": "2026-12-10T12:01:17",
+  "vehicle_count": 46,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
     {
-      "name": "2013RAM1500",
-      "url": "https://willyml1979-dotcom.github.io/heartland-toyota-mirror/used/46540e9ae7c1.html",
+      "name": "2009ToyotaMatrix",
+      "url": "https://willyml1979-dotcom.github.io/heartland-toyota-mirror/used/6d5947707337.html",
       "condition": "used",
-      "price": 22900.0,
+      "price": 10900.0,
       "price_currency": "CAD"
     },
     {
@@ -17,6 +17,13 @@
       "url": "https://willyml1979-dotcom.github.io/heartland-toyota-mirror/used/5e53254003b1.html",
       "condition": "used",
       "price": 6500.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2015ToyotaTacoma",
+      "url": "https://willyml1979-dotcom.github.io/heartland-toyota-mirror/used/0d8c954d8c5e.html",
+      "condition": "used",
+      "price": 23900.0,
       "price_currency": "CAD"
     },
     {
@@ -34,6 +41,20 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2016MazdaCX-5",
+      "url": "https://willyml1979-dotcom.github.io/heartland-toyota-mirror/used/2751dfc1d760.html",
+      "condition": "used",
+      "price": 17900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2016ToyotaTacoma",
+      "url": "https://willyml1979-dotcom.github.io/heartland-toyota-mirror/used/13e675ad7e7a.html",
+      "condition": "used",
+      "price": 32900.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2017Toyota4X4 TUNDRA DBL CAB SR 5.7L",
       "url": "https://willyml1979-dotcom.github.io/heartland-toyota-mirror/used/2eefebe82395.html",
       "condition": "used",
@@ -48,10 +69,17 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019ToyotaRAV4",
-      "url": "https://willyml1979-dotcom.github.io/heartland-toyota-mirror/used/89d9216d9081.html",
+      "name": "2019ChevroletTraverse",
+      "url": "https://willyml1979-dotcom.github.io/heartland-toyota-mirror/used/24cf3d1526fe.html",
       "condition": "used",
-      "price": 25900.0,
+      "price": 21900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019SubaruForester",
+      "url": "https://willyml1979-dotcom.github.io/heartland-toyota-mirror/used/457e39e45136.html",
+      "condition": "used",
+      "price": 24900.0,
       "price_currency": "CAD"
     },
     {
@@ -62,10 +90,10 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020RAM1500",
-      "url": "https://willyml1979-dotcom.github.io/heartland-toyota-mirror/used/d1ceedcfc567.html",
+      "name": "2020HondaCivic",
+      "url": "https://willyml1979-dotcom.github.io/heartland-toyota-mirror/used/1d1875792ecf.html",
       "condition": "used",
-      "price": 36500.0,
+      "price": 42959.0,
       "price_currency": "CAD"
     },
     {
@@ -76,10 +104,24 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2021ToyotaHighlander Hybrid",
+      "url": "https://willyml1979-dotcom.github.io/heartland-toyota-mirror/used/00c0b605afe5.html",
+      "condition": "used",
+      "price": 41900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023ToyotaRAV4",
+      "url": "https://willyml1979-dotcom.github.io/heartland-toyota-mirror/used/e8be278f23e3.html",
+      "condition": "used",
+      "price": 39900.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2023ToyotaTundra",
       "url": "https://willyml1979-dotcom.github.io/heartland-toyota-mirror/used/95f781cef8d0.html",
       "condition": "used",
-      "price": 69500.0,
+      "price": 68500.0,
       "price_currency": "CAD"
     },
     {
@@ -93,7 +135,21 @@
       "name": "2024ToyotaTundra CrewMax Limited",
       "url": "https://willyml1979-dotcom.github.io/heartland-toyota-mirror/used/0fdac38d4198.html",
       "condition": "used",
-      "price": 55400.0,
+      "price": 54500.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025ToyotaRAV4",
+      "url": "https://willyml1979-dotcom.github.io/heartland-toyota-mirror/used/76b3f59bacde.html",
+      "condition": "used",
+      "price": 39800.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025ToyotaRAV4",
+      "url": "https://willyml1979-dotcom.github.io/heartland-toyota-mirror/used/72e27c6622c3.html",
+      "condition": "used",
+      "price": 39800.0,
       "price_currency": "CAD"
     },
     {
